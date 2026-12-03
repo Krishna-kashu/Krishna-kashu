@@ -1,81 +1,107 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Exo+2&size=38&duration=3000&pause=1000&color=6A0DAD&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Krishnaveni+👋;Java+Developer+%7C+Backend+Focused" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Exo+2&size=32&duration=3000&pause=1000&color=6A0DAD&center=true&vCenter=true&width=750&lines=Hi%2C+I+am+Krishnaveni;AI+%2F+ML+Developer;Voice+Agents+%7C+RAG+%7C+LLM+Fine-tuning" alt="Hi, I am Krishnaveni - AI/ML Developer" />
 </h1>
 
 ---
 
 ## 👩‍💻 About Me
 
-I’m **Krishnaveni**, a **B.E graduate in Artificial Intelligence & Machine Learning** with a strong interest in **Java development and backend systems**.
+I’m **Krishnaveni**, an **AI/ML developer** at **DWise Healthcare IT, Bengaluru**, building and deploying Generative AI and machine learning solutions in Python.
 
-I enjoy working close to the core of applications — **logic, data handling, clean code, and problem-solving**.  
-Most of my learning comes from **building real projects**, breaking things, and fixing them again.
+I enjoy working close to the core of applications: **logic, data handling, clean code, and problem-solving**.
 
-- 🎓 B.E Graduate (AI & ML)
-- 💻 Java-focused developer with hands-on project experience
-- 🧠 Strong in OOP, Collections, and core programming concepts
-- 🌱 Currently improving backend skills & real-world coding practices
-- ✍️ I also enjoy writing short quotes — creativity keeps me balanced
+- 🎓 B.E. in AI & Machine Learning, Govt. Engineering College, Challakere (VTU), **8.95 CGPA**
+- 🤖 Working on voice agents, RAG chatbots, LLM fine-tuning and Indic-language translation
+- ⚙️ Backend experience in both **Python (FastAPI)** and **Java (Spring Boot)**
+- ✍️ I also enjoy writing short quotes; creativity keeps me balanced
 
 ---
 
-## 🛠️ My Tech Stack
+## 💼 Experience
 
-### 🌐 Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+### AI Developer · DWise Healthcare IT
+*Jan 2026 – Present*
+
+- 📞 Built and deployed a **phone voice agent** for appointment booking, with swappable **Gemini Live** and **Pipecat** engines (~350 ms average TTS time-to-first-audio on the Pipecat cascade)
+- ⚡ Fixed a 3+ minute tool-response stall found in testing, bringing tool round-trips typically under **350 ms**
+- 🔐 Isolated call sessions with single-use tokens and strict state cleanup
+- 🗣️ Built a near-real-time **Indian-language speech translation** pipeline
+- 📚 Built a **healthcare document Q&A chatbot (RAG)** with source-cited answers
+- 🧬 Fine-tuned **BioMistral-7B with QLoRA** on ~1,000 clinical cases, including a train/test leakage audit
+- 📝 Integrated a Google Meet transcription bot's notes output with an internal notes platform
+
+### Software Development Intern · X-WORKZ ODC
+*Mar 2025 – Dec 2025*
+
+- Developed REST APIs with **Spring Boot, Hibernate and MySQL**
+
+---
+
+## 🛠️ Tech Stack
+
+### 🧠 LLM & Generative AI
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![PEFT](https://img.shields.io/badge/PEFT-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![QLoRA](https://img.shields.io/badge/QLoRA%2FLoRA-6A0DAD?style=flat)
+![RAG](https://img.shields.io/badge/RAG-6A0DAD?style=flat)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-6A0DAD?style=flat)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A0DAD?style=flat)
+
+### 🎙️ Voice & Speech
+![Gemini Live](https://img.shields.io/badge/Gemini_Live-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Pipecat](https://img.shields.io/badge/Pipecat-333333?style=flat)
+![Asterisk](https://img.shields.io/badge/Asterisk_ARI-F68F1E?style=flat&logo=asterisk&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white)
+![AWS Transcribe](https://img.shields.io/badge/AWS_Transcribe-232F3E?style=flat)
+![Silero VAD](https://img.shields.io/badge/Silero_VAD-555555?style=flat)
+![IndicConformer](https://img.shields.io/badge/IndicConformer-555555?style=flat)
+![IndicTrans2](https://img.shields.io/badge/IndicTrans2-555555?style=flat)
 
 ### ⚙️ Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat)
+![asyncio](https://img.shields.io/badge/asyncio-3776AB?style=flat)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-FF6F00?style=flat)
-![Servlet](https://img.shields.io/badge/Servlet-6DB33F?style=flat)
-![JSP](https://img.shields.io/badge/JSP-007396?style=flat)
-![REST API](https://img.shields.io/badge/REST_API-FF6F00?style=flat)
 
-### 🗄️ Databases
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
+### 🗄️ Data & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### 🔧 Version Control
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-### 🛠️ Dev Tools & Build
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellij-idea&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Swagger UI](https://img.shields.io/badge/Swagger_UI-85EA2D?style=flat&logo=swagger&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
 
 ---
 
 ## 🚀 Selected Projects
 
-### 🎯 Face Recognition Attendance System
-- Built using **OpenCV & KNN**
-- Detects faces in real-time and marks attendance automatically
-- Integrated GUI and email notification system  
-**Skills:** Computer Vision, Python, ML logic, real-time processing
+### ☎️ Browser-Based Call Center with AI Voice Agent
+- **Asterisk** call center (ARI, PJSIP, WebRTC) with DTMF handoff to human agents
+- Media bridge converting G.711 μ-law 8 kHz audio to 16/24 kHz PCM over WebSockets for real-time AI agents
 
-### 🖼️ Pencil Sketch Generator
-- Converts normal images into pencil-sketch style outputs
-- Implemented using OpenCV image processing techniques  
-**Skills:** Python, OpenCV, image transformation
+**Tech:** Asterisk, ARI, WebRTC, SIP.js, FastAPI, Docker Compose
+
+### 🎯 Face Recognition Attendance System
+- Detects faces in real time and marks attendance automatically, with a GUI and email notifications
+
+**Tech:** Python, OpenCV, KNN
 
 ### 🤖 Voice & Gesture Controlled Assistant
-- Voice commands + hand gesture recognition
-- Used **MediaPipe** for gesture control  
-**Skills:** Python, human-computer interaction concepts
+- Combines voice commands with hand gesture recognition
 
-### 🏙️ Smart City Guide (Java)
-- Java-based application for organized city information
-- Focused on **clean structure and core Java concepts**  
-**Skills:** Core Java, OOP, logic building
+**Tech:** Python, MediaPipe
+
+### 🖼️ Pencil Sketch Generator
+- Converts images into pencil-sketch style outputs
+
+**Tech:** Python, OpenCV
+
+### 🏙️ Smart City Guide
+- Organizes city information with a focus on clean structure
+
+**Tech:** Core Java, OOP
 
 ---
 
@@ -83,7 +109,7 @@ Most of my learning comes from **building real projects**, breaking things, and 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Krishna-kashu&show_icons=true&theme=radical" width="32%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Krishna-kashu&theme=radical" width="32%"/>
+  <img src="https://streak-stats.demolab.com/?user=Krishna-kashu&theme=radical" width="32%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-kashu&layout=compact&theme=radical" width="32%"/>
 </p>
 
@@ -91,7 +117,7 @@ Most of my learning comes from **building real projects**, breaking things, and 
 
 ## 🌱 Beyond Code
 
-- ✨ I write short, meaningful **quotes** — some are on [Instagram](https://instagram.com/krishna_24official)
+- ✨ I write short, meaningful **quotes**; some are on [Instagram](https://instagram.com/krishna_24official)
 - 🎧 Music helps me stay focused and creative
 - 📈 I believe consistency matters more than speed
 
