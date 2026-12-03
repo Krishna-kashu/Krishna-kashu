@@ -28,7 +28,6 @@ I enjoy working close to the core of applications: **logic, data handling, clean
 - 🗣️ Built a near-real-time **Indian-language speech translation** pipeline
 - 📚 Built a **healthcare document Q&A chatbot (RAG)** with source-cited answers
 - 🧬 Fine-tuned **BioMistral-7B with QLoRA** on ~1,000 clinical cases, including a train/test leakage audit
-- 📝 Integrated a Google Meet transcription bot's notes output with an internal notes platform
 
 ### Software Development Intern · X-WORKZ ODC
 *Mar 2025 – Dec 2025*
